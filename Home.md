@@ -1,7 +1,7 @@
 Welcome to the FishLeg wiki!
 
 
-Status: 
+`FishLeg Library Status`: 
 | Task          | Status      | Due Date |
 | ------------- |:-------------:| -----:|
 | Library v1 | Done | $1600 |
@@ -10,5 +10,8 @@ Status:
 | Time Profiling | In progress |    $1 |
 | Speedups | In progress |    $1 |
 | Implement New Layers | - |    $1 |
+
+
+
 
 
