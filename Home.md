@@ -1,5 +1,8 @@
 Welcome to the FishLeg wiki!
 
+Monthly Meetings:
+2023/02/02     - FishLeg Status – Execution Ready?
+
 
 Next scheduled merge to master:
 - After MINST and FACES are reproduced correctly (Ritwik+Jamie), and the Speedups are implemented (Rui)
