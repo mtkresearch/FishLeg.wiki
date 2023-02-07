@@ -1,7 +1,10 @@
 Welcome to the FishLeg wiki!
 
 
-## FishLeg Library Status: 
+Next scheduled merge to master:
+- After MINST and FACES are reproduced correctly (Ritwik+Jamie), and the Speedups are implemented (Rui)
+
+### FishLeg Library Status: 
 | Task          | Status      | 
 | ------------- |:-------------:| 
 | Library v1 | Done | 
@@ -12,7 +15,7 @@ Welcome to the FishLeg wiki!
 | Implement New Layers | - | 
 
 
-## FishLeg Pruning: 
+### FishLeg Pruning: 
 | Task          | Status      | 
 | ------------- |:-------------:| 
 | Investigate SparseML library and compatibility | Done |
@@ -21,7 +24,7 @@ Welcome to the FishLeg wiki!
 | Reproduce reference benchmark results for pruning | - | 
 | Implement FishLeg pruning | - | 
 
-## FishLeg Finetuning: 
+### FishLeg Finetuning: 
 | Task          | Status      | 
 | ------------- |:-------------:| 
 | Running BLOOM+1 finetuning | For review | 
