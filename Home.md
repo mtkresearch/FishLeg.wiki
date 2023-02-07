@@ -1,7 +1,7 @@
 Welcome to the FishLeg wiki!
 
 
-FishLeg Library Status: 
+## FishLeg Library Status: 
 | Task          | Status      | 
 | ------------- |:-------------:| 
 | Library v1 | Done | 
@@ -12,7 +12,7 @@ FishLeg Library Status:
 | Implement New Layers | - | 
 
 
-FishLeg Pruning: 
+## FishLeg Pruning: 
 | Task          | Status      | 
 | ------------- |:-------------:| 
 | Investigate SparseML library and compatibility | Done |
@@ -21,14 +21,11 @@ FishLeg Pruning:
 | Reproduce reference benchmark results for pruning | - | 
 | Implement FishLeg pruning | - | 
 
-FishLeg Finetuning: 
+## FishLeg Finetuning: 
 | Task          | Status      | 
 | ------------- |:-------------:| 
-| Library v1 | Done | 
-| MNIST Reproduced| Done | 
-| FACES Reproduced| In progress |  
-| Time Profiling | In progress | 
-| Speedups | In progress | 
-| Implement New Layers | - | 
+| Running BLOOM+1 finetuning | For review | 
+| Review Literature | In progress | 
+
 
 
