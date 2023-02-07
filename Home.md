@@ -2,34 +2,33 @@ Welcome to the FishLeg wiki!
 
 
 FishLeg Library Status: 
-| Task          | Status      | Due Date |
-| ------------- |:-------------:| -----:|
-| Library v1 | Done | $1600 |
-| MNIST Reproduced| Done | $1600 |
-| FACES Reproduced| In progress |   $12 |
-| Time Profiling | In progress |    $1 |
-| Speedups | In progress |    $1 |
-| Implement New Layers | - |    $1 |
+| Task          | Status      | 
+| ------------- |:-------------:| 
+| Library v1 | Done | 
+| MNIST Reproduced| Done |
+| FACES Reproduced| In progress |
+| Time Profiling | In progress | 
+| Speedups | In progress | 
+| Implement New Layers | - | 
 
 
 FishLeg Pruning: 
-| Task          | Status      | Due Date |
-| ------------- |:-------------:| -----:|
-| Investigate SparseML library \n and compatibility | Done | $1600 |
-| MNIST Reproduced| Done | $1600 |
-| FACES Reproduced| In progress |   $12 |
-| Time Profiling | In progress |    $1 |
-| Speedups | In progress |    $1 |
-| Implement New Layers | - |    $1 |
+| Task          | Status      | 
+| ------------- |:-------------:| 
+| Investigate SparseML library and compatibility | Done |
+| Review state-of-the-art literature for pruning | In progress |
+| Implement transformer layer for FishLeg | - |
+| Reproduce reference benchmark results for pruning | - | 
+| Implement FishLeg pruning | - | 
 
 FishLeg Finetuning: 
-| Task          | Status      | Due Date |
-| ------------- |:-------------:| -----:|
-| Library v1 | Done | $1600 |
-| MNIST Reproduced| Done | $1600 |
-| FACES Reproduced| In progress |   $12 |
-| Time Profiling | In progress |    $1 |
-| Speedups | In progress |    $1 |
-| Implement New Layers | - |    $1 |
+| Task          | Status      | 
+| ------------- |:-------------:| 
+| Library v1 | Done | 
+| MNIST Reproduced| Done | 
+| FACES Reproduced| In progress |  
+| Time Profiling | In progress | 
+| Speedups | In progress | 
+| Implement New Layers | - | 
 
 
