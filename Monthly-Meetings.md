@@ -1,1 +1,0 @@
-[2023/02/07 : FishLeg Status – Execution Ready?](https://github.com/mtkresearch/FishLeg/wiki/2023-02-02-FishLeg-Status-%E2%80%93-Execution-Ready%3F)
